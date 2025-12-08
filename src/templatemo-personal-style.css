@@ -1170,7 +1170,7 @@ https://templatemo.com/tm-593-personal-shape
 
         /* Animation Classes */
         .fade-in {
-            opacity: 0;
+            /* opacity: 0; */
             transform: translateY(40px);
             transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -1181,7 +1181,7 @@ https://templatemo.com/tm-593-personal-shape
         }
 
         .slide-in-left {
-            opacity: 0;
+            /* opacity: 0; */
             transform: translateX(-60px);
             transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -1192,7 +1192,7 @@ https://templatemo.com/tm-593-personal-shape
         }
 
         .slide-in-right {
-            opacity: 0;
+            /* opacity: 0; */
             transform: translateX(60px);
             transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
         }
