@@ -235,7 +235,7 @@ https://templatemo.com/tm-593-personal-shape
             width: 100%;
         }
 
-        /* Mobile Menu */
+        /* Mobile Menu Toggle Button */
         .mobile-menu-toggle {
             display: none;
             flex-direction: column;
@@ -265,6 +265,7 @@ https://templatemo.com/tm-593-personal-shape
             transform: rotate(45deg) translate(-5px, -6px);
         }
 
+        /* Mobile Menu Panel */
         .mobile-menu {
             position: fixed;
             top: 0;
@@ -306,6 +307,7 @@ https://templatemo.com/tm-593-personal-shape
         .mobile-menu.active .mobile-nav-links li:nth-child(2) { transition-delay: 0.2s; }
         .mobile-menu.active .mobile-nav-links li:nth-child(3) { transition-delay: 0.3s; }
         .mobile-menu.active .mobile-nav-links li:nth-child(4) { transition-delay: 0.4s; }
+        .mobile-menu.active .mobile-nav-links li:nth-child(5) { transition-delay: 0.5s; }
 
         .mobile-nav-links a {
             font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', sans-serif;
@@ -322,6 +324,55 @@ https://templatemo.com/tm-593-personal-shape
 
         .mobile-nav-links a:hover {
             transform: scale(1.05);
+        }
+
+        /* CRITICAL: Mobile Responsive Styles */
+        @media (max-width: 768px) {
+            /* Show hamburger menu button */
+            .mobile-menu-toggle {
+                display: flex;
+            }
+            
+            /* Hide desktop navigation */
+            .nav-links {
+                display: none;
+            }
+            
+            /* Adjust logo size */
+            .logo {
+                font-size: 1.5rem;
+            }
+            
+            /* Adjust mobile menu font size for smaller screens */
+            .mobile-nav-links a {
+                font-size: 2rem;
+            }
+        }
+
+        /* Extra small screens */
+        @media (max-width: 480px) {
+            .nav-container {
+                padding: 0 1rem;
+            }
+            
+            .mobile-nav-links a {
+                font-size: 1.75rem;
+            }
+            
+            .mobile-nav-links li {
+                margin: 1.5rem 0;
+            }
+        }
+
+        /* Tablet landscape */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .nav-links {
+                gap: 1.5rem;
+            }
+            
+            .nav-links a {
+                font-size: 0.9rem;
+            }
         }
 
         /* Hero Section */
